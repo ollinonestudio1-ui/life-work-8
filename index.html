@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Life Work App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <!-- App Logo -->
+  <header>
+    <img src="https://i.postimg.cc/3xYTpvFh/life-work.png" alt="Life Work Logo" class="logo">
+    <h1>Life Work App</h1>
+  </header>
+
+  <!-- Motivation Section -->
+  <section class="card">
+    <h2 id="motivation">Loading motivation...</h2>
+    <button onclick="refreshMotivation()">🔄 New Motivation</button>
+  </section>
+
+  <!-- Timetable Section -->
+  <section class="card">
+    <h2>📅 Timetable</h2>
+    <input type="text" id="taskInput" placeholder="Enter task...">
+    <input type="time" id="taskTime">
+    <button onclick="addTask()">➕ Add Task</button>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- Expenses Section -->
+  <section class="card">
+    <h2>💰 Expenses</h2>
+    <input type="number" id="expenseAmount" placeholder="Enter amount">
+    <button onclick="addExpense()">➕ Add Expense</button>
+    <button onclick="setBudget()">🎯 Set Monthly Budget</button>
+    <p id="budgetStatus"></p>
+    <ul id="expenseList"></ul>
+    <p><strong>Total:</strong> <span id="totalExpense">0</span></p>
+  </section>
+
+  <!-- Notes Section -->
+  <section class="card">
+    <h2>📝 Notes</h2>
+    <input type="text" id="noteTitle" placeholder="Note title">
+    <textarea id="noteContent" placeholder="Write your note..."></textarea>
+    <button onclick="saveNote()">💾 Save Note</button>
+    <ul id="noteList"></ul>
+  </section>
+</body>
+</html>

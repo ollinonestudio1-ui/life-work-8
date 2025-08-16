@@ -1,0 +1,20 @@
+{
+  "name": "Life Work App",
+  "short_name": "LifeWork",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0078ff",
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/3xYTpvFh/life-work.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://i.postimg.cc/3xYTpvFh/life-work.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
